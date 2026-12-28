@@ -1,3 +1,11 @@
 {
-    "mids": ["89dd327671dd"]
+    "mids": ["89dd327671dd"],
+    "options": [
+        {"name": "Single card"},
+        {"name": "Two cards"}
+    ],
+    "permissions": {
+        "89dd327671dd": 3
+    },
+    "default": 1
 }
