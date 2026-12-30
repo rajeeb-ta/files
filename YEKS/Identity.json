@@ -6,8 +6,8 @@
         {"name": "Coins"}
     ],
     "permissions": {
-        "89dd327671dd": 8,
-        "c36c4aec649e": 8
+        "89dd327671dd": 3,
+        "c36c4aec649e": 3
     },
     "default": 1
 }
