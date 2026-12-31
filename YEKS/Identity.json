@@ -1,8 +1,7 @@
 {
     "mids": ["89dd327671dd", "c36c4aec649e", "7285584eaf66"],
     "options": [
-        {"name": "Single card"},
-        {"name": "Two cards"},
+        {"name": "Cards"},
         {"name": "Coins"}
     ],
     "permissions": {
